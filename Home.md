@@ -1,7 +1,5 @@
 # Welcome to the mriqception wiki!
 
-# Welcome to the mriqception wiki!
-
 _1 page with how-to usage - line by line examples
 for every step, do an explanation w/requirements(you must have done xyz...it does this)
 what arguments require, what format
