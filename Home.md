@@ -62,12 +62,12 @@ Importantly, mriqception does not tell you whether your IQMs are "good" or not. 
 ## Requirements
 
 1. You must have run <a href="https://github.com/poldracklab/mriqc">MRIQC</a> on your data least at the group level, and generated group .TSV files for each modality (T1w, T2w, BOLD) you want to look at. These are named something like `group_t1w.tsv` and/or `group_bold.tsv`, and should be located in `/<PATH TO YOUR BIDS DIRECTORY>/derivatives/mriqc/`
-2. <ADD OTHER REQUIREMENTS HERE>
-3. <ADD OTHER REQUIREMENTS HERE>
+2. < ADD OTHER REQUIREMENTS HERE >
+3. < ADD OTHER REQUIREMENTS HERE >
 
 ## Functions
 
-<ADD FUNCTIONS USED, W/EXPLANATIONS, HERE>
+< ADD FUNCTIONS USED, W/EXPLANATIONS, HERE >
 
 
 
@@ -89,7 +89,7 @@ _*Ideas*_:
 
 ## How to contribute
 
-<ADD INSTRUCTIONS FOR CONTRIBUTORS HERE>
+< ADD INSTRUCTIONS FOR CONTRIBUTORS HERE >
 
 # Resources
 
