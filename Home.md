@@ -41,7 +41,7 @@ From this figure, you can immediately see that the second example dataset falls 
 
 mriqception takes user IQMs from MRIQC and plots them relative to IQMs pulled from the 200k+ images in MRIQC web API (we're going to call those  "normative" IQMs). The user has the option to filter their API query by relevant acquisition parameters, such as TR/TE.
 
-mriqception also features a brief description of the IQM, shown as a tooltip when you mouseover the name of the IQM. We have tried to make these descriptions as user-friendly as possible
+mriqception also features a brief description of the IQM, shown as a tooltip when you mouseover the name of the IQM. We have tried to make these descriptions as user-friendly as possible.
 
 
 ### What mriqception does NOT do
