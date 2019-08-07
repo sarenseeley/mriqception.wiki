@@ -4,7 +4,7 @@
   * [Why mriqception exists](#why-mriqception-exists)
     + [Why is this useful?](#why-is-this-useful-)
   * [What mriqception does](#what-mriqception-does)
-  * [What mriqception does NOT do](#what-mriqception-does-not-do)
+    + [What mriqception does NOT do](#what-mriqception-does-not-do)
 - [How to use mriqception](#how-to-use-mriqception)
   * [Requirements](#requirements)
   * [Functions](#functions)
@@ -40,7 +40,7 @@ From this figure, you can immediately see that the second example dataset falls 
 
 Takes user IQMs from MRIQC and plots them relative to IQMs pulled from the 200k+ images in MRIQC web API (we're going to call those  "normative" IQMs).
 
-## What mriqception does NOT do
+### What mriqception does NOT do
 
 Like <a href="https://github.com/poldracklab/mriqc">MRIQC</a>, mriqception is descriptive rather than prescriptive.
 
@@ -86,5 +86,6 @@ Importantly, mriqception does not tell you whether your IQMs are "good" or not. 
 
 # Resources
 
-<a href="https://github.com/poldracklab/mriqc">MRIQC</a><br>
-<a href="https://mriqc.readthedocs.io/en/stable/">MRIQC documentation</a>
+* <a href="https://github.com/poldracklab/mriqc">MRIQC</a>
+* <a href="https://mriqc.readthedocs.io/en/stable/">MRIQC documentation</a>
+* <a href="https://github.com/neurohackademy/2019_projects">Neurohackademy 2019 projects repo</a>
