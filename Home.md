@@ -26,7 +26,8 @@ For example, in this dataset it's easy to see that there's one participant whose
 
 ![first example: obvious outlier on boxplot](https://github.com/sarenseeley/mriqception/blob/master/docs/wikiplot1.png)
 
-But in this dataset, there are no obvious outliers - however, note that _everyone_ in this sample has an undesirably high degree of motion (mean FD >2mm!)
+
+But in the dataset shown below, there are no obvious outliers. However, note that _everyone_ in this sample has an undesirably high degree of motion (mean FD >2mm!)
 
 ![second example: no obvious outliers on boxplot, but everyone's mean FD is >2mm](https://github.com/sarenseeley/mriqception/blob/master/docs/wikiplot2.png)
 
