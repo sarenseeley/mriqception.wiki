@@ -38,7 +38,10 @@ From this figure, you can immediately see that the second example dataset falls 
 
 ## What mriqception does
 
-Takes user IQMs from MRIQC and plots them relative to IQMs pulled from the 200k+ images in MRIQC web API (we're going to call those  "normative" IQMs).
+mriqception takes user IQMs from MRIQC and plots them relative to IQMs pulled from the 200k+ images in MRIQC web API (we're going to call those  "normative" IQMs). The user has the option to filter their API query by relevant acquisition parameters, such as TR/TE.
+
+mriqception also features a brief description of the IQM, shown as a tooltip when you mouseover the name of the IQM. We have tried to make these descriptions as user-friendly as possible
+
 
 ### What mriqception does NOT do
 
@@ -73,10 +76,11 @@ Importantly, mriqception does not tell you whether your IQMs are "good" or not. 
 
 ## Features to add?
 
+* Create a better user interface.
 * Display "normative" datapoints colored by crowdsourced ratings for that image (_Exclude, Poor, Acceptable, Excellent_), if available from the web API.
-* Ability to automatically get relevant acquisition parameters from the BIDS dataset JSONs and plug them into the web API query, rather than the user having to manually input them.
+* Ability to automatically get relevant acquisition parameters from the BIDS dataset JSON files and plug them into the web API query, rather than the user having to manually input them.
 * Query web API by additional conditions and combinations of parameters (currently only works with a limited number of search conditions).
-* Integrate with <a href="https://github.com/poldracklab/mriqc">MRIQC</a> to plot IQMs from the web API as part of the group HTML reports from MRIQC?
+* Integrate with <a href="https://github.com/poldracklab/mriqc">MRIQC</a> group HTML reports? 
 
 * _Probably not feasible given that MRIQC doesn't have or push this information afaik but it would be nice to be able to look at web API data from only certain populations, i.e., child or clinical samples, which may have different ranges of "normative" values for certain IQMs (i.e., those impacted by motion).
 
